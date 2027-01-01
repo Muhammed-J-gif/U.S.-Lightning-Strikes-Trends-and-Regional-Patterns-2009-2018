@@ -1,0 +1,1 @@
+# U.S.-Lightning-Strikes-Trends-and-Regional-Patterns-2009-2018
